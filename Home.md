@@ -46,7 +46,7 @@ Python logró integrarse de manera satisfactoria a Instagram debido a la impleme
 **Spotify:** 
 ![Spotify](https://logodownload.org/wp-content/uploads/2016/09/Spotify-logo.png)
 La gran empresa de streaming musical, defiende de manera firme a Python, esto debido a que lo usan principalmente para análisis de datos y servicios de back-end. La razón por la cual la empresa se decidió por este lenguaje, es debido a la rapidez que tiene el proceso de desarrollo cuando se escribe y codifica en Python. Spotify usa más de 6000 procesos Python individuales, los cuales trabajan juntos sobre los nodos del clúster Hadoop.
-![p1](https://i.ibb.co/T8kQNxt/Whats-App-Image-2021-12-05-at-12-35-13-8.jpg)
+
 **Facebook:**
 ![Facebook](https://1000marcas.net/wp-content/uploads/2019/12/Facebook-logo.png)
 Aunque no es el lenguaje más usado de la empresa, si se lleva su tercer lugar, solo por detrás de C ++ y su dialecto PHP patentado, Hack.
@@ -60,6 +60,20 @@ Netflix al igual que Spotify lo usa para potenciar el análisis de sus datos, pe
 ![Dropbox](https://logos-marcas.com/wp-content/uploads/2020/11/Dropbox-Emblema.png)
 
 Casi el 100 por ciento del código de Dropbox está escrito en Python, siendo usado en el cliente desktop como en la app. El motivo por el que usan Python es porque se puede brindar un soporte multiplataforma, aprendizaje y legibilidad.
+
+## Procesos de Instalación 
+Actualmente Python es un lenguaje de programación multiplataforma, es decir que es compatible para Windows, Linux/Unix, Mac OS X.
+En este caso les mostraremos como instalarlo en sistemas operativos Windows. 
+**Paso 1**
+Nos dirigiremos a la página oficial de Python: [https://www.python.org/](Python Oficial)
+
+
+
+
+
+
+
+
 *
 
 ## Bibliografía
