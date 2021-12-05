@@ -123,7 +123,14 @@ Marzal, A., & Gracia, I. (2003). Introducción a la programación con Python (Vo
 Alba. (23 de Enero de 2021). Discoder. Obtenido de Python: ventajas y desventajas: https://www.discoder.tech/python-ventajas-desventajas/
 Cesar, J. (13 de Septiembre de 2020). Facialix. Obtenido de Las 10 principales empresas de tecnología que utilizan Python en sus productos: https://blog.facialix.com/las-10-principales-empresas-de-tecnologia-que-utilizan-python-en-sus-productos/
 Golubin, A. (10 de Agosto de 2020). Artem Golubin. Obtenido de Garbage collection in Python: things you need to know: https://rushter.com/blog/python-garbage-collector/
+Gretel. (s. f.). Logo Netflix [Ilustración]. Stickpng. https://www.stickpng.com/es/img/iconos-logotipos-emojis/companias-technologicas/logo-netflix
+Kedar, R. (1978, 30 julio). Logo Google [Ilustración]. Stickpng. https://www.stickpng.com/es/img/iconos-logotipos-emojis/companias-technologicas/logo-google
+Logo Dropbox. (2007). [Ilustración]. 1000 Marcas.net. https://1000marcas.net/dropbox-logo/
 Nel, S. (5 de Agosto de 2021). Scribd. Obtenido de Actividad 1 - Ventajas y Desventajas de Python: https://es.scribd.com/document/494087804/Actividad-1-ventajas-y-desventajas-de-Python
 Salcedo, L. (18 de Junio de 2018). Mi Diario Python. Obtenido de 9 empresas de Internet que utilizan Python: https://pythondiario.com/2018/06/9-empresas-de-internet-que-utilizan.html
+Systrom, K. (2011). Logo Instagram [Ilustración]. Logos Marcas. https://logos-marcas.com/instagram-logo/
+The Cuban Council, & Buzzard, M. (2004). Logo Facebook [Ilustración]. 1000 Marcas.net. https://1000marcas.net/facebook-logo/
 Tokyo School. (16 de Julio de 2021). Tokyo School. Obtenido de ¿Quiénes usan Python? Descubre las empresas que utilizan este lenguaje: https://www.tokioschool.com/noticias/quienes-usan-python-empresas/
 Vasquez, F. (6 de Enero de 2019). KEEPCODING. Obtenido de Ventajas y Desventajas de Python: https://keepcoding.io/blog/ventajas-y-desventajas-de-python/#Desventajas_de_Python
+Wilsson, C. (2006). Logo Spotify [Ilustración]. Logo Download. https://es.logodownload.org/spotify-logo/
+
