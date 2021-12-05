@@ -40,7 +40,7 @@ Es por ello que algunas de las más grandes empresas del mundo lo usan, y a cont
 El gigante tecnológico que brinda servicios donde se incluyen YouTube, Stadia, entre otros. Parece muy curiosa la filosofía que manejaba en sus inicios, la cual enunciaba “Python donde podamos, C++ donde debemos”. Aunque Google por su gran variedad de servicios necesita de una gran variedad de lenguajes de programación, Python hoy en día recibe soporte prioritario por parte de Google.
 
 **Instagram:**
-![Instagram](http://assets.stickpng.com/images/580b57fcd9996e24bc43c521.png)
+![Insta](https://logos-marcas.com/wp-content/uploads/2020/04/Instagram-Logo.png)
 Python logró integrarse de manera satisfactoria a Instagram debido a la implementación del marco web Django, el cual se encuentra en su totalidad escrito en Python. El uso de este lenguaje se basó por su filosofía “hacerlo simple primero”. Además, su uso ayudó al backend de Instagram, ya que permitió un mejor manejo de los recursos, para de esta manera procesar más usuarios. 
 
 **Spotify:** 
@@ -63,7 +63,7 @@ Casi el 100 por ciento del código de Dropbox está escrito en Python, siendo us
 *
 
 ## Bibliografía
-![p1](file:///D:/USUARIO/Nueva%20carpeta%20(3)/WhatsApp%20Image%202021-12-05%20at%2012.35.13.jpeg)
+
 Challenger-Pérez, Ivet, & Díaz-Ricardo, Yanet, & Becerra-García, Roberto Antonio (2014). El lenguaje de programación Python. Ciencias Holguín, XX(2),1-13.[fecha de Consulta 2 de Diciembre de 2021]. ISSN: . Disponible en:   https://www.redalyc.org/articulo.oa?id=181531232001
 
 Marzal, A., & Gracia, I. (2003). Introducción a la programación con Python (Vol. 1). Edición Internet. https://ns2.elhacker.net/timofonica/manuales/Introduccion_%20Programacion_Python.pdf
