@@ -36,6 +36,7 @@ Python es el lenguaje de programación por excelencia. Esto debido a que soporta
 Es por ello que algunas de las más grandes empresas del mundo lo usan, y a continuación detallaremos algunas de las más importantes:
 
 **Google:**
+![Google](http://assets.stickpng.com/images/580b57fcd9996e24bc43c51f.png)
 El gigante tecnológico que brinda servicios donde se incluyen YouTube, Stadia, entre otros. Parece muy curiosa la filosofía que manejaba en sus inicios, la cual enunciaba “Python donde podamos, C++ donde debemos”. Aunque Google por su gran variedad de servicios necesita de una gran variedad de lenguajes de programación, Python hoy en día recibe soporte prioritario por parte de Google.
 
 **Instagram:**
