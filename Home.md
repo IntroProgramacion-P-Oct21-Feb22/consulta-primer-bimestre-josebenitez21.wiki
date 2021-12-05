@@ -64,8 +64,10 @@ Casi el 100 por ciento del código de Dropbox está escrito en Python, siendo us
 ## Procesos de Instalación 
 Actualmente Python es un lenguaje de programación multiplataforma, es decir que es compatible para Windows, Linux/Unix, Mac OS X.
 En este caso les mostraremos como instalarlo en sistemas operativos Windows. 
+
 **Paso 1**
-Nos dirigiremos a la página oficial de Python: [https://www.python.org/](Python Oficial)
+Nos dirigiremos a la página oficial de Python: [https://www.python.org/](Python Oficial). Luego, nos dirigimos al apartado Downloads. 
+![p1](https://i.ibb.co/tH7tXLH/1.png)
 
 
 
