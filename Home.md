@@ -45,10 +45,12 @@ Python logró integrarse de manera satisfactoria a Instagram debido a la impleme
 
 **Spotify:** 
 ![Spotify](https://logodownload.org/wp-content/uploads/2016/09/Spotify-logo.png)
+
 La gran empresa de streaming musical, defiende de manera firme a Python, esto debido a que lo usan principalmente para análisis de datos y servicios de back-end. La razón por la cual la empresa se decidió por este lenguaje, es debido a la rapidez que tiene el proceso de desarrollo cuando se escribe y codifica en Python. Spotify usa más de 6000 procesos Python individuales, los cuales trabajan juntos sobre los nodos del clúster Hadoop.
 
 **Facebook:**
-![Facebook](https://1000marcas.net/wp-content/uploads/2019/12/Facebook-logo.png)Aunque no es el lenguaje más usado de la empresa, si se lleva su tercer lugar, solo por detrás de C ++ y su dialecto PHP patentado, Hack.
+![Facebook](https://1000marcas.net/wp-content/uploads/2019/12/Facebook-logo.png)
+Aunque no es el lenguaje más usado de la empresa, si se lleva su tercer lugar, solo por detrás de C ++ y su dialecto PHP patentado, Hack.
 Python es responsable de numerosos servicios de gestión de infraestructura.
 
 **Netflix:**
@@ -68,11 +70,39 @@ En este caso les mostraremos como instalarlo en sistemas operativos Windows.
 Nos dirigiremos a la página oficial de Python: [https://www.python.org/](Python Oficial). Luego, nos dirigimos al apartado Downloads. 
 ![p1](https://i.ibb.co/tH7tXLH/1.png)
 
+**Paso 2**
+Damos clic en la versión de Python que deseamos descargar. Seleccionamos el archivo que sea compatible con nuestro computador.
+Nota: Es muy importante que se descargue el archivo que dice "installer".
+![p2](https://i.ibb.co/b6r5DJh/2.png)
 
+**Paso 3**
+Una vez descargado el archivo, procedemos a su instalación. Damos doble clic sobre el ejecutable y esperemos a que se presente la ventana de instalación.
+![p3](https://i.ibb.co/MC0T4Bp/3.png)
 
+**Paso 4**
+Cuando aparezca la pantalla de instalación es muy importante que marquemos la opción "Add Python to PATH", es importante ya que si no agrega Python a la RUTA en su sistema operativo Windows, no podrá ejecutar el intérprete de Python, iniciar un entorno de programación virtual o ejecutar comandos como pip install desde la terminal.
+Luego se elije el tipo de instalación, si se desea una instalación personalizada o por defecto. 
+![p4](https://i.ibb.co/6nrQw6Q/4.png)
 
+**Paso 5**
+El proceso de instalación comenzará y tendremos que esperar hasta que este culmine.
+![p5](https://i.ibb.co/VxDwcyK/Whats-App-Image-2021-12-05-at-12-35-13-4.jpg)
 
+**Paso 6**
+Una vez el proceso concluya, damos clic en "close".
+![p6](https://i.ibb.co/DgQrJ0p/6.png)
 
+**Paso 7**
+Para comprobar que nuestro computador tiene instalado Python, debemos dar presionar la tecla "windows + r". Posteriormente, se abrirá una pequeña casilla en la cual deberemos digitar "cmd" y damos clic en "aceptar".
+![p7](https://i.ibb.co/7CCw3KH/7.png)
+
+**Paso 8**
+Se abrirá una consola propia del sistema Windows. En este apartado debemos introducir la palabra "python" y dar un enter. (Escribir la palabra tal y como lo muestra la imagen).
+![p8](https://i.ibb.co/n8cxK65/Whats-App-Image-2021-12-05-at-12-35-13-7.jpg)
+
+**Paso 9**
+Se desplegará un texto dentro de la consola indicando que Python se encuentra correctamente instalado, aparte nos indica la versión que nuestro dispositivo posee. Y listo, tu ordenador posee uno de los lenguajes de programación más top del medio con el cual podrás adentrarte al maravilloso mundo de la programación. ¡Buena suerte! 
+![p9](https://i.ibb.co/d5X7ShJ/9.png)
 
 
 *
