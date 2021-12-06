@@ -1,6 +1,6 @@
 # Python
-                                         *Por:*Ronin Carrión 
-                                               José Luis Benítez.
+                                         ### Por Ronin Carrión y José Benítez
+                                               
 ![python](https://cosasdedevs.com/media/sections/images/python.png)
 ## ¿Qué es Python?
 Python es un lenguaje de programación de alto nivel, ya que dentro del lenguaje se encuentra con características y estructuras de datos propias que lo hacen pertenecer a este grupo como:
