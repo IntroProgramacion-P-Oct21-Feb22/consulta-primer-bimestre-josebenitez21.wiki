@@ -1,6 +1,6 @@
 # Python
 
-Escrito por Ronin Carrión y José Benítez
+Escrito por Ronin Carrión y José Luis Benítez.
                                                
 ![python](https://cosasdedevs.com/media/sections/images/python.png)
 ## ¿Qué es Python?
