@@ -115,6 +115,11 @@ Se desplegará un texto dentro de la consola indicando que Python se encuentra c
 
 ![p9](https://i.ibb.co/d5X7ShJ/9.png)
 
+## Procesos de Instalación 
+**Ejemplos Python**
+![p12](https://ibb.co/FX8rj2G)
+
+![p13](https://i.ibb.co/G0MmXpy/Whats-App-Image-2021-12-05-at-22-09-11.jpg)
 
 *
 
