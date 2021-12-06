@@ -1,5 +1,6 @@
 # Python
-                                         ###Por Ronin Carrión y José Benítez
+
+Por Ronin Carrión y José Benítez
                                                
 ![python](https://cosasdedevs.com/media/sections/images/python.png)
 ## ¿Qué es Python?
